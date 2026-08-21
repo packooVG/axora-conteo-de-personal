@@ -1,0 +1,8 @@
+# GitHub Pages Configuration for AXORA
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag
+
+# Build settings
+markdown: kramdown
+encoding: utf-8
